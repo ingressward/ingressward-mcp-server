@@ -1,6 +1,7 @@
 {
   "name": "@ingressward/mcp-server",
   "version": "1.0.0",
+  "mcpName": "io.github.ingressward/mcp-server",
   "description": "IngressWard MCP server — filter prompts for injection, evasive spacing, and obscene content",
   "type": "module",
   "bin": {
