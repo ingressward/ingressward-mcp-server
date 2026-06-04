@@ -9,7 +9,7 @@
   },
   "files": ["dist"],
   "scripts": {
-    "build": "tsup src/index.ts --format esm --dts --banner.js '#!/usr/bin/env node'",
+    "build": "tsup",
     "test": "vitest run",
     "dev": "tsx src/index.ts"
   },
