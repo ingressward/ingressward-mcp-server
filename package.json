@@ -1,0 +1,42 @@
+{
+  "name": "@ingressward/mcp-server",
+  "version": "1.0.0",
+  "description": "IngressWard MCP server — filter prompts for injection, evasive spacing, and obscene content",
+  "type": "module",
+  "bin": {
+    "ingressward-mcp": "./dist/index.js"
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --dts --banner.js '#!/usr/bin/env node'",
+    "test": "vitest run",
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsup": "^8.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0",
+    "vitest": "^2.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "prompt-injection",
+    "llm-security",
+    "ai-safety",
+    "ingressward"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ingressward/ingressward-mcp-server.git"
+  },
+  "homepage": "https://www.ingressward.com"
+}
